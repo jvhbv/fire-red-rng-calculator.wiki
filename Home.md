@@ -28,17 +28,3 @@ Luckily, I put comments after each variable giving a brief description of what t
 14. `CultureInfo provider = CultureInfo.InvariantCulture;` is also a mandatory variable that you need when running `int.TryParse`, but only when you need a custom number style to parse from (aka hexadecimal), so it is therefore just another byproduct of having those functions to prevent crashes.
 15. When you get to `bool initSeedParse = false;`, you've arrived at the boolean responsible for keeping you in the initial seed hex question if you don't enter actual hexadecimal characters. It is set to true and allows you to continue if you enter hex-compatible characters when you submit your response to the question.
 16. Lastly, `bool repeatInputParse = false;` is identical in function and usage to the previous boolean, but this time it's responsible for the number of times to repeat question, and only parses accepts decimal characters.
-
-## Possible future feature implementations
-
-Adding a way to print only frames after a given RNG frame
-
-Making this a GUI application
-
-Writing results to a file
-
-Adding a way for the application to recommend selecting an attack on a specific RNG frame so the crit/roll check is done on the exactly correct frame, so you don't have to manually do that small part (might be version/language exclusive due to text)
-
-Adding a way to switch algorithms to gain semi-compatibility with Pokémon Colosseum
-
-Adding an option to change what the minimum roll you accept is
