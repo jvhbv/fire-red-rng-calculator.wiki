@@ -28,3 +28,15 @@ Luckily, I put comments after each variable giving a brief description of what t
 14. `CultureInfo provider = CultureInfo.InvariantCulture;` is also a mandatory variable that you need when running `int.TryParse`, but only when you need a custom number style to parse from (aka hexadecimal), so it is therefore just another byproduct of having those functions to prevent crashes.
 15. When you get to `bool initSeedParse = false;`, you've arrived at the boolean responsible for keeping you in the initial seed hex question if you don't enter actual hexadecimal characters. It is set to true and allows you to continue if you enter hex-compatible characters when you submit your response to the question.
 16. Lastly, `bool repeatInputParse = false;` is identical in function and usage to the previous boolean, but this time it's responsible for the number of times to repeat question, and only parses accepts decimal characters.
+
+
+### Part 2- The Questions
+From here I'm going to dive into a bit more technical explanations until I get enough time to simplify the explanation. Got it? Good. This section also assumes you read through Part 1 if you want to know all there is to know about the program.
+
+For the first question, you have a simple `while` loop that receives your response to the initial seed hex value, then runs a quick `int.TryParse` using hexadecimal numbers testing if you input the correct form of characters, and if not, it sends you back to the beginning of the question.
+
+The second question is essentially identical in structure, with the only notable difference being that it only accepts decimal numbers for its `int.TryParse`.
+
+The third question is quite different in structure comparatively, as it only wants to have 2 possible outcomes, either true or false. This is achieved by using a quick `IndexOf` query on the string you input to see if the first letter is a "y" or a "Y", leaving it false if it doesn't find it, and setting it true if it does find it.
+
+The fourth question is similar to the third, with the only notable difference being that, before it asks you the question, it checks if you answered yes to the previous one by using a quick `if(){}` statement checking whether the boolean controlled by question 3 is set to true.
