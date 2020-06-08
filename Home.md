@@ -2,6 +2,8 @@
 
 You've reached the roadmap for why this application works and possible future additions to the application.
 
+Just a quick thing to note on the documentation - it might be a bit behind at any given time, especially when 1 or 2 commits add or move around large amounts of code at once.
+
 ## How does this thing even work?
 
 To be completely honest, the application itself is pretty simple. Looking at the source code, which I tried to make as readable and concise as I could, you can see there are 3 major sections in how the application runs, those being the initialization, questions, and the actual calculation and display of the RNG values.
